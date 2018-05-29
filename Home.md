@@ -4,13 +4,12 @@
 
 <br>
 Vamos preparar o ambiente para desenvolvimento com Cordova, independente da plataforma. Essencialmente, vamos instalar:
-
+<br><br>
 • Node.js<br>
 • Cordova<br>
 • Google Chrome<br>
 
 
-Se você já tiver esses componentes instalados, pode pular este capítulo. Senão, acompanhe a seção específica de cada um.
 ***
 <br><br>
 [Node.js](https://nodejs.org/en/)

@@ -55,8 +55,11 @@ Neste ponto, temos como criar um novo projeto Cordova para rodar nos navegadores
 <br>
 
 Abra um terminal e entre na pasta onde quer criar o novo projeto. E aí digite em um só comando:
+<br>
 
-cordova create nomepasta com.seudominio.garconapp "Título único de seu app"
+**_cordova create nomepasta com.seudominio.garconapp "Título único de seu app"_**
+
+<br>
 Ele deve gerar a pasta garconapp cheio de arquivos dentro. É só um HelloWorld* simples.
 
 Abra um terminal e entre na pasta do projeto. Então, adicione a plataforma browser com:
